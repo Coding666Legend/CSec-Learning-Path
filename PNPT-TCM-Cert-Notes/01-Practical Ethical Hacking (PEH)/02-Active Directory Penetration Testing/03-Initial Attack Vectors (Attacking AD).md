@@ -206,3 +206,15 @@ Hands-on:
 4. **Kerberos Delegation**
    - Consider adding administrative users to the Protected Users group or marking their accounts as **Account is sensitive and cannot be delegated**.
    - This will prevent any impersonation of that user via delegation.
+
+# Initial Internal Attack Strategy
+1. **Begin day with mitm6 or Responder**
+2. **Run scans to generate traffic**
+3. **If scans are taking too long, look for websites in scope (http_version)**
+4. **Look for default credentials on web logins:**
+	- Printers
+	- Jenkins
+	- CMS
+	- etc
+5. **Just Think Outside The Box...**
+
