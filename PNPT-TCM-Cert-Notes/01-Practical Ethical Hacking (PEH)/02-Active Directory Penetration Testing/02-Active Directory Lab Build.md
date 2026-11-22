@@ -11,13 +11,14 @@
 | **root domain name:**    | ECorp.local (MARVEL.local) |
 | **DSRM pass:**           | Pass123!                   |
 
-**Windows 10 Clients (DUs) :**
+**Windows 10 Client Computers (DUs) :**
 
-| User PC 1      |                                   | User PC 2      |                  |
-| -------------- | --------------------------------- | -------------- | ---------------- |
-| **Full Name:** | Elliot Alderson<br>(Frank Castle) | **Full Name:** | Darlene Alderson |
-| **PC Name:**   | ElliotA                           | **PC Name:**   | DarleneA         |
-| **pass:**      | Elliot@443                        | **pass:**      | Darlene@80       |
+| User PC 1                        |                                   | User PC 2                        |                                    |
+| -------------------------------- | --------------------------------- | -------------------------------- | ---------------------------------- |
+| **Full Name:**<br>**(username)** | Elliot Alderson<br>(Frank Castle) | **Full Name:**<br>**(username)** | Darlene Alderson<br>(Peter Parker) |
+| **PC Name:**                     | ElliotA                           | **PC Name:**                     | DarleneA                           |
+| **pass:**                        | Elliot@443                        | **pass:**                        | Darlene@80                         |
+|                                  | 192.168.122.89                    |                                  | 192.162.122.8                      |
 
 > setting up users, groups and polices...
 
