@@ -1,0 +1,10 @@
+Name,HighValue,Description,AdminCount
+ADMINISTRATORS@ECORP.LOCAL,True,Administrators have complete and unrestricted access to the computer/domain,True
+DOMAIN ADMINS@ECORP.LOCAL,True,Designated administrators of the domain,True
+ENTERPRISE ADMINS@ECORP.LOCAL,True,Designated administrators of the enterprise,True
+KEY ADMINS@ECORP.LOCAL,False,Members of this group can perform administrative actions on key objects within the domain.,True
+ENTERPRISE KEY ADMINS@ECORP.LOCAL,False,Members of this group can perform administrative actions on key objects within the forest.,True
+SCHEMA ADMINS@ECORP.LOCAL,False,Designated administrators of the schema,True
+DNSADMINS@ECORP.LOCAL,False,DNS Administrators Group,False
+STORAGE REPLICA ADMINISTRATORS@ECORP.LOCAL,False,Members of this group have complete and unrestricted access to all features of Storage Replica.,False
+HYPER-V ADMINISTRATORS@ECORP.LOCAL,False,Members of this group have complete and unrestricted access to all features of Hyper-V.,False

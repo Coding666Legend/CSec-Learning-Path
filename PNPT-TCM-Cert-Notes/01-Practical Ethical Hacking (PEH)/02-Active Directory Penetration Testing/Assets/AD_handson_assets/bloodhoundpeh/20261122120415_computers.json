@@ -1,0 +1,438 @@
+{
+    "data": [
+        {
+            "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-1108",
+            "AllowedToAct": [],
+            "PrimaryGroupSID": "S-1-5-21-1360590498-2050753370-4261172895-515",
+            "LocalAdmins": {
+                "Collected": false,
+                "FailureReason": null,
+                "Results": []
+            },
+            "PSRemoteUsers": {
+                "Collected": false,
+                "FailureReason": null,
+                "Results": []
+            },
+            "Properties": {
+                "name": "DARLENEA.ECORP.LOCAL",
+                "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+                "domain": "ECORP.LOCAL",
+                "distinguishedname": "CN=DARLENEA,CN=COMPUTERS,DC=ECORP,DC=LOCAL",
+                "unconstraineddelegation": false,
+                "enabled": true,
+                "trustedtoauth": false,
+                "samaccountname": "DARLENEA$",
+                "haslaps": false,
+                "lastlogon": 1795414944,
+                "lastlogontimestamp": 1795374150,
+                "pwdlastset": 1795374150,
+                "whencreated": 1795374150,
+                "serviceprincipalnames": [
+                    "RestrictedKrbHost/DARLENEA",
+                    "HOST/DARLENEA",
+                    "RestrictedKrbHost/DarleneA.ECORP.local",
+                    "HOST/DarleneA.ECORP.local"
+                ],
+                "description": null,
+                "operatingsystem": "Windows 10 Pro",
+                "operatingsystemname": "Windows 10 Pro",
+                "operatingsystemservicepack": null,
+                "operatingsystemversion": "10.0 (19045)",
+                "sidhistory": []
+            },
+            "RemoteDesktopUsers": {
+                "Collected": false,
+                "FailureReason": null,
+                "Results": []
+            },
+            "DcomUsers": {
+                "Collected": false,
+                "FailureReason": null,
+                "Results": []
+            },
+            "AllowedToDelegate": [],
+            "Sessions": {
+                "Collected": false,
+                "FailureReason": null,
+                "Results": []
+            },
+            "PrivilegedSessions": {
+                "Collected": false,
+                "FailureReason": null,
+                "Results": []
+            },
+            "RegistrySessions": {
+                "Collected": false,
+                "FailureReason": null,
+                "Results": []
+            },
+            "Aces": [
+                {
+                    "RightName": "Owns",
+                    "IsInherited": false,
+                    "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "GenericAll",
+                    "IsInherited": false,
+                    "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "GenericAll",
+                    "IsInherited": false,
+                    "PrincipalSID": "ECORP.LOCAL-S-1-5-32-548",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "AddKeyCredentialLink",
+                    "IsInherited": true,
+                    "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-526",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "AddKeyCredentialLink",
+                    "IsInherited": true,
+                    "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-527",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "GenericAll",
+                    "IsInherited": true,
+                    "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "GenericWrite",
+                    "IsInherited": true,
+                    "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "WriteOwner",
+                    "IsInherited": true,
+                    "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "WriteDacl",
+                    "IsInherited": true,
+                    "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group"
+                }
+            ],
+            "HasSIDHistory": [],
+            "IsDeleted": false,
+            "Status": null,
+            "IsACLProtected": false
+        },
+        {
+            "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-1000",
+            "AllowedToAct": [],
+            "PrimaryGroupSID": "S-1-5-21-1360590498-2050753370-4261172895-516",
+            "LocalAdmins": {
+                "Collected": true,
+                "FailureReason": null,
+                "Results": [
+                    {
+                        "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-500",
+                        "ObjectType": "User"
+                    },
+                    {
+                        "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-519",
+                        "ObjectType": "Group"
+                    },
+                    {
+                        "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-512",
+                        "ObjectType": "Group"
+                    },
+                    {
+                        "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-1103",
+                        "ObjectType": "User"
+                    },
+                    {
+                        "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-1104",
+                        "ObjectType": "User"
+                    }
+                ]
+            },
+            "PSRemoteUsers": {
+                "Collected": true,
+                "FailureReason": null,
+                "Results": []
+            },
+            "Properties": {
+                "name": "EVILCORP-DC.ECORP.LOCAL",
+                "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+                "domain": "ECORP.LOCAL",
+                "distinguishedname": "CN=EVILCORP-DC,OU=DOMAIN CONTROLLERS,DC=ECORP,DC=LOCAL",
+                "unconstraineddelegation": true,
+                "enabled": true,
+                "trustedtoauth": false,
+                "samaccountname": "EVILCORP-DC$",
+                "haslaps": false,
+                "lastlogon": 1795408799,
+                "lastlogontimestamp": 1795320185,
+                "pwdlastset": 1795320173,
+                "whencreated": 1795320145,
+                "serviceprincipalnames": [
+                    "Dfsr-12F9A27C-BF97-4787-9364-D31B6C55EB04/EvilCorp-DC.ECORP.local",
+                    "ldap/EvilCorp-DC.ECORP.local/ForestDnsZones.ECORP.local",
+                    "ldap/EvilCorp-DC.ECORP.local/DomainDnsZones.ECORP.local",
+                    "DNS/EvilCorp-DC.ECORP.local",
+                    "GC/EvilCorp-DC.ECORP.local/ECORP.local",
+                    "RestrictedKrbHost/EvilCorp-DC.ECORP.local",
+                    "RestrictedKrbHost/EVILCORP-DC",
+                    "RPC/6e0893d0-e753-409c-a4d0-1475227b4391._msdcs.ECORP.local",
+                    "HOST/EVILCORP-DC/ECORP",
+                    "HOST/EvilCorp-DC.ECORP.local/ECORP",
+                    "HOST/EVILCORP-DC",
+                    "HOST/EvilCorp-DC.ECORP.local",
+                    "HOST/EvilCorp-DC.ECORP.local/ECORP.local",
+                    "E3514235-4B06-11D1-AB04-00C04FC2DCD2/6e0893d0-e753-409c-a4d0-1475227b4391/ECORP.local",
+                    "ldap/EVILCORP-DC/ECORP",
+                    "ldap/6e0893d0-e753-409c-a4d0-1475227b4391._msdcs.ECORP.local",
+                    "ldap/EvilCorp-DC.ECORP.local/ECORP",
+                    "ldap/EVILCORP-DC",
+                    "ldap/EvilCorp-DC.ECORP.local",
+                    "ldap/EvilCorp-DC.ECORP.local/ECORP.local"
+                ],
+                "description": null,
+                "operatingsystem": "Windows Server 2022 Standard Evaluation",
+                "operatingsystemname": "Windows Server 2022 Standard Evaluation",
+                "operatingsystemservicepack": null,
+                "operatingsystemversion": "10.0 (20348)",
+                "sidhistory": []
+            },
+            "RemoteDesktopUsers": {
+                "Collected": true,
+                "FailureReason": null,
+                "Results": []
+            },
+            "DcomUsers": {
+                "Collected": true,
+                "FailureReason": null,
+                "Results": []
+            },
+            "AllowedToDelegate": [],
+            "Sessions": {
+                "Collected": true,
+                "FailureReason": null,
+                "Results": []
+            },
+            "PrivilegedSessions": {
+                "Collected": false,
+                "FailureReason": null,
+                "Results": []
+            },
+            "RegistrySessions": {
+                "Collected": false,
+                "FailureReason": null,
+                "Results": []
+            },
+            "Aces": [
+                {
+                    "RightName": "Owns",
+                    "IsInherited": false,
+                    "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "GenericAll",
+                    "IsInherited": false,
+                    "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "AddKeyCredentialLink",
+                    "IsInherited": true,
+                    "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-526",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "AddKeyCredentialLink",
+                    "IsInherited": true,
+                    "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-527",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "GenericAll",
+                    "IsInherited": true,
+                    "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "GenericWrite",
+                    "IsInherited": true,
+                    "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "WriteOwner",
+                    "IsInherited": true,
+                    "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "WriteDacl",
+                    "IsInherited": true,
+                    "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group"
+                }
+            ],
+            "HasSIDHistory": [],
+            "IsDeleted": false,
+            "Status": null,
+            "IsACLProtected": false
+        },
+        {
+            "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-1107",
+            "AllowedToAct": [],
+            "PrimaryGroupSID": "S-1-5-21-1360590498-2050753370-4261172895-515",
+            "LocalAdmins": {
+                "Collected": true,
+                "FailureReason": null,
+                "Results": [
+                    {
+                        "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-512",
+                        "ObjectType": "Group"
+                    },
+                    {
+                        "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-500",
+                        "ObjectType": "User"
+                    },
+                    {
+                        "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-1105",
+                        "ObjectType": "User"
+                    }
+                ]
+            },
+            "PSRemoteUsers": {
+                "Collected": true,
+                "FailureReason": null,
+                "Results": []
+            },
+            "Properties": {
+                "name": "ELLIOTA.ECORP.LOCAL",
+                "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+                "domain": "ECORP.LOCAL",
+                "distinguishedname": "CN=ELLIOTA,CN=COMPUTERS,DC=ECORP,DC=LOCAL",
+                "unconstraineddelegation": false,
+                "enabled": true,
+                "trustedtoauth": false,
+                "samaccountname": "ELLIOTA$",
+                "haslaps": false,
+                "lastlogon": 1795414960,
+                "lastlogontimestamp": 1795374084,
+                "pwdlastset": 1795374084,
+                "whencreated": 1795374084,
+                "serviceprincipalnames": [
+                    "RestrictedKrbHost/ELLIOTA",
+                    "HOST/ELLIOTA",
+                    "RestrictedKrbHost/ElliotA.ECORP.local",
+                    "HOST/ElliotA.ECORP.local"
+                ],
+                "description": null,
+                "operatingsystem": "Windows 10 Pro",
+                "operatingsystemname": "Windows 10 Pro",
+                "operatingsystemservicepack": null,
+                "operatingsystemversion": "10.0 (19045)",
+                "sidhistory": []
+            },
+            "RemoteDesktopUsers": {
+                "Collected": true,
+                "FailureReason": null,
+                "Results": []
+            },
+            "DcomUsers": {
+                "Collected": true,
+                "FailureReason": null,
+                "Results": []
+            },
+            "AllowedToDelegate": [],
+            "Sessions": {
+                "Collected": true,
+                "FailureReason": null,
+                "Results": []
+            },
+            "PrivilegedSessions": {
+                "Collected": false,
+                "FailureReason": null,
+                "Results": []
+            },
+            "RegistrySessions": {
+                "Collected": false,
+                "FailureReason": null,
+                "Results": []
+            },
+            "Aces": [
+                {
+                    "RightName": "Owns",
+                    "IsInherited": false,
+                    "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "GenericAll",
+                    "IsInherited": false,
+                    "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "GenericAll",
+                    "IsInherited": false,
+                    "PrincipalSID": "ECORP.LOCAL-S-1-5-32-548",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "AddKeyCredentialLink",
+                    "IsInherited": true,
+                    "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-526",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "AddKeyCredentialLink",
+                    "IsInherited": true,
+                    "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-527",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "GenericAll",
+                    "IsInherited": true,
+                    "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "GenericWrite",
+                    "IsInherited": true,
+                    "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "WriteOwner",
+                    "IsInherited": true,
+                    "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "WriteDacl",
+                    "IsInherited": true,
+                    "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group"
+                }
+            ],
+            "HasSIDHistory": [],
+            "IsDeleted": false,
+            "Status": null,
+            "IsACLProtected": false
+        }
+    ],
+    "meta": {
+        "methods": 0,
+        "type": "computers",
+        "count": 3,
+        "version": 5
+    }
+}

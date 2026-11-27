@@ -1,0 +1,53 @@
+┌──(root㉿kali)-[/home/kali/AD_Workspace]
+└─# nmap --script=smb2-security-mode.nse -p 445 192.168.122.0/24
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-11-22 01:22 -0500
+Nmap scan report for operator666sys.local (192.168.122.1)
+Host is up (0.00025s latency).
+
+PORT    STATE  SERVICE
+445/tcp closed microsoft-ds
+MAC Address: 52:54:00:BF:4F:F8 (QEMU virtual NIC)
+
+Nmap scan report for 192.168.122.75
+Host is up (0.00092s latency).
+
+PORT    STATE SERVICE
+445/tcp open  microsoft-ds
+MAC Address: 52:54:00:72:BC:50 (QEMU virtual NIC)
+
+Host script results:
+| smb2-security-mode: 
+|   3.1.1: 
+|_    Message signing enabled and required
+
+Nmap scan report for DarleneA (192.168.122.172)
+Host is up (0.00089s latency).
+
+PORT    STATE SERVICE
+445/tcp open  microsoft-ds
+MAC Address: 52:54:00:9B:D0:0A (QEMU virtual NIC)
+
+Host script results:
+| smb2-security-mode: 
+|   3.1.1: 
+|_    Message signing enabled but not required
+
+Nmap scan report for ElliotA (192.168.122.244)
+Host is up (0.00075s latency).
+
+PORT    STATE SERVICE
+445/tcp open  microsoft-ds
+MAC Address: 52:54:00:86:C2:DE (QEMU virtual NIC)
+
+Host script results:
+| smb2-security-mode: 
+|   3.1.1: 
+|_    Message signing enabled but not required
+
+Nmap scan report for kali (192.168.122.71)
+Host is up.
+
+PORT    STATE    SERVICE
+445/tcp filtered microsoft-ds
+
+Nmap done: 256 IP addresses (5 hosts up) scanned in 4.31 seconds

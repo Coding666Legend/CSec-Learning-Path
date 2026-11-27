@@ -1,0 +1,733 @@
+[{
+    "attributes": {
+        "accountExpires": [
+            "9999-12-31 23:59:59.999999+00:00"
+        ],
+        "badPasswordTime": [
+            "1601-01-01 00:00:00+00:00"
+        ],
+        "badPwdCount": [
+            0
+        ],
+        "cn": [
+            "Darlene Alderson"
+        ],
+        "codePage": [
+            0
+        ],
+        "countryCode": [
+            0
+        ],
+        "dSCorePropagationData": [
+            "1601-01-01 00:00:00+00:00"
+        ],
+        "displayName": [
+            "Darlene Alderson"
+        ],
+        "distinguishedName": [
+            "CN=Darlene Alderson,CN=Users,DC=ECORP,DC=local"
+        ],
+        "givenName": [
+            "Darlene"
+        ],
+        "instanceType": [
+            4
+        ],
+        "lastLogoff": [
+            "1601-01-01 00:00:00+00:00"
+        ],
+        "lastLogon": [
+            "2026-11-23 04:39:59.693233+00:00"
+        ],
+        "lastLogonTimestamp": [
+            "2026-11-22 19:27:04.865362+00:00"
+        ],
+        "logonCount": [
+            6
+        ],
+        "name": [
+            "Darlene Alderson"
+        ],
+        "objectCategory": [
+            "CN=Person,CN=Schema,CN=Configuration,DC=ECORP,DC=local"
+        ],
+        "objectClass": [
+            "top",
+            "person",
+            "organizationalPerson",
+            "user"
+        ],
+        "objectGUID": [
+            "{e434b596-2484-43eb-874f-43c4f2cac58d}"
+        ],
+        "objectSid": [
+            "S-1-5-21-1360590498-2050753370-4261172895-1106"
+        ],
+        "primaryGroupID": [
+            513
+        ],
+        "pwdLastSet": [
+            "2026-11-22 04:26:21.727385+00:00"
+        ],
+        "sAMAccountName": [
+            "DAlderson"
+        ],
+        "sAMAccountType": [
+            805306368
+        ],
+        "sn": [
+            "Alderson"
+        ],
+        "uSNChanged": [
+            20578
+        ],
+        "uSNCreated": [
+            16533
+        ],
+        "userAccountControl": [
+            66048
+        ],
+        "userPrincipalName": [
+            "DAlderson@ECORP.local"
+        ],
+        "whenChanged": [
+            "2026-11-22 19:27:04+00:00"
+        ],
+        "whenCreated": [
+            "2026-11-22 04:26:21+00:00"
+        ]
+    },
+    "dn": "CN=Darlene Alderson,CN=Users,DC=ECORP,DC=local"
+},{
+    "attributes": {
+        "accountExpires": [
+            "9999-12-31 23:59:59.999999+00:00"
+        ],
+        "badPasswordTime": [
+            "2026-11-22 19:41:19.637344+00:00"
+        ],
+        "badPwdCount": [
+            0
+        ],
+        "cn": [
+            "Elliot Alderson"
+        ],
+        "codePage": [
+            0
+        ],
+        "countryCode": [
+            0
+        ],
+        "dSCorePropagationData": [
+            "1601-01-01 00:00:00+00:00"
+        ],
+        "displayName": [
+            "Elliot Alderson"
+        ],
+        "distinguishedName": [
+            "CN=Elliot Alderson,CN=Users,DC=ECORP,DC=local"
+        ],
+        "givenName": [
+            "Elliot"
+        ],
+        "instanceType": [
+            4
+        ],
+        "lastLogoff": [
+            "1601-01-01 00:00:00+00:00"
+        ],
+        "lastLogon": [
+            "2026-11-23 04:59:53.134886+00:00"
+        ],
+        "lastLogonTimestamp": [
+            "2026-11-22 19:26:44.771694+00:00"
+        ],
+        "logonCount": [
+            8
+        ],
+        "name": [
+            "Elliot Alderson"
+        ],
+        "objectCategory": [
+            "CN=Person,CN=Schema,CN=Configuration,DC=ECORP,DC=local"
+        ],
+        "objectClass": [
+            "top",
+            "person",
+            "organizationalPerson",
+            "user"
+        ],
+        "objectGUID": [
+            "{c4e5f258-bba1-4703-8a0f-6ec1deaa5f20}"
+        ],
+        "objectSid": [
+            "S-1-5-21-1360590498-2050753370-4261172895-1105"
+        ],
+        "primaryGroupID": [
+            513
+        ],
+        "pwdLastSet": [
+            "2026-11-22 04:25:04.130610+00:00"
+        ],
+        "sAMAccountName": [
+            "EAlderson"
+        ],
+        "sAMAccountType": [
+            805306368
+        ],
+        "sn": [
+            "Alderson"
+        ],
+        "uSNChanged": [
+            20576
+        ],
+        "uSNCreated": [
+            16526
+        ],
+        "userAccountControl": [
+            66048
+        ],
+        "userPrincipalName": [
+            "EAlderson@ECORP.local"
+        ],
+        "whenChanged": [
+            "2026-11-22 19:26:44+00:00"
+        ],
+        "whenCreated": [
+            "2026-11-22 04:25:04+00:00"
+        ]
+    },
+    "dn": "CN=Elliot Alderson,CN=Users,DC=ECORP,DC=local"
+},{
+    "attributes": {
+        "accountExpires": [
+            "9999-12-31 23:59:59.999999+00:00"
+        ],
+        "adminCount": [
+            1
+        ],
+        "badPasswordTime": [
+            "1601-01-01 00:00:00+00:00"
+        ],
+        "badPwdCount": [
+            0
+        ],
+        "cn": [
+            "SQL Service"
+        ],
+        "codePage": [
+            0
+        ],
+        "countryCode": [
+            0
+        ],
+        "dSCorePropagationData": [
+            "2026-11-22 04:22:40+00:00",
+            "1601-01-01 00:00:00+00:00"
+        ],
+        "description": [
+            "This is A Service Account. It's Password is SS@DA2022"
+        ],
+        "displayName": [
+            "SQL Service"
+        ],
+        "distinguishedName": [
+            "CN=SQL Service,CN=Users,DC=ECORP,DC=local"
+        ],
+        "givenName": [
+            "SQL"
+        ],
+        "instanceType": [
+            4
+        ],
+        "lastLogoff": [
+            "1601-01-01 00:00:00+00:00"
+        ],
+        "lastLogon": [
+            "1601-01-01 00:00:00+00:00"
+        ],
+        "logonCount": [
+            0
+        ],
+        "memberOf": [
+            "CN=Group Policy Creator Owners,OU=Groups,DC=ECORP,DC=local",
+            "CN=Domain Admins,OU=Groups,DC=ECORP,DC=local",
+            "CN=Enterprise Admins,OU=Groups,DC=ECORP,DC=local",
+            "CN=Schema Admins,OU=Groups,DC=ECORP,DC=local",
+            "CN=Administrators,CN=Builtin,DC=ECORP,DC=local"
+        ],
+        "name": [
+            "SQL Service"
+        ],
+        "objectCategory": [
+            "CN=Person,CN=Schema,CN=Configuration,DC=ECORP,DC=local"
+        ],
+        "objectClass": [
+            "top",
+            "person",
+            "organizationalPerson",
+            "user"
+        ],
+        "objectGUID": [
+            "{6a30508c-7f13-4f31-96c0-53c14b41ddb1}"
+        ],
+        "objectSid": [
+            "S-1-5-21-1360590498-2050753370-4261172895-1104"
+        ],
+        "primaryGroupID": [
+            513
+        ],
+        "pwdLastSet": [
+            "2026-11-22 04:20:48.020309+00:00"
+        ],
+        "sAMAccountName": [
+            "SQLService"
+        ],
+        "sAMAccountType": [
+            805306368
+        ],
+        "servicePrincipalName": [
+            "EvilCorp-DC/SQLService.ECORP.local:60111"
+        ],
+        "sn": [
+            "Service"
+        ],
+        "uSNChanged": [
+            16540
+        ],
+        "uSNCreated": [
+            16479
+        ],
+        "userAccountControl": [
+            66048
+        ],
+        "userPrincipalName": [
+            "SQLService@ECORP.local"
+        ],
+        "whenChanged": [
+            "2026-11-22 04:30:00+00:00"
+        ],
+        "whenCreated": [
+            "2026-11-22 04:20:48+00:00"
+        ]
+    },
+    "dn": "CN=SQL Service,CN=Users,DC=ECORP,DC=local"
+},{
+    "attributes": {
+        "accountExpires": [
+            "9999-12-31 23:59:59.999999+00:00"
+        ],
+        "adminCount": [
+            1
+        ],
+        "badPasswordTime": [
+            "1601-01-01 00:00:00+00:00"
+        ],
+        "badPwdCount": [
+            0
+        ],
+        "cn": [
+            "Tyrell Wellick"
+        ],
+        "codePage": [
+            0
+        ],
+        "countryCode": [
+            0
+        ],
+        "dSCorePropagationData": [
+            "2026-11-22 04:22:40+00:00",
+            "1601-01-01 00:00:00+00:00"
+        ],
+        "displayName": [
+            "Tyrell Wellick"
+        ],
+        "distinguishedName": [
+            "CN=Tyrell Wellick,CN=Users,DC=ECORP,DC=local"
+        ],
+        "givenName": [
+            "Tyrell"
+        ],
+        "instanceType": [
+            4
+        ],
+        "lastLogoff": [
+            "1601-01-01 00:00:00+00:00"
+        ],
+        "lastLogon": [
+            "1601-01-01 00:00:00+00:00"
+        ],
+        "logonCount": [
+            0
+        ],
+        "memberOf": [
+            "CN=Group Policy Creator Owners,OU=Groups,DC=ECORP,DC=local",
+            "CN=Domain Admins,OU=Groups,DC=ECORP,DC=local",
+            "CN=Enterprise Admins,OU=Groups,DC=ECORP,DC=local",
+            "CN=Schema Admins,OU=Groups,DC=ECORP,DC=local",
+            "CN=Administrators,CN=Builtin,DC=ECORP,DC=local"
+        ],
+        "name": [
+            "Tyrell Wellick"
+        ],
+        "objectCategory": [
+            "CN=Person,CN=Schema,CN=Configuration,DC=ECORP,DC=local"
+        ],
+        "objectClass": [
+            "top",
+            "person",
+            "organizationalPerson",
+            "user"
+        ],
+        "objectGUID": [
+            "{fa2acfa5-4522-4ac8-b99f-a166f2b61b9e}"
+        ],
+        "objectSid": [
+            "S-1-5-21-1360590498-2050753370-4261172895-1103"
+        ],
+        "primaryGroupID": [
+            513
+        ],
+        "pwdLastSet": [
+            "2026-11-22 04:13:45.782835+00:00"
+        ],
+        "sAMAccountName": [
+            "TWellick"
+        ],
+        "sAMAccountType": [
+            805306368
+        ],
+        "sn": [
+            "Wellick"
+        ],
+        "uSNChanged": [
+            16505
+        ],
+        "uSNCreated": [
+            16457
+        ],
+        "userAccountControl": [
+            66048
+        ],
+        "userPrincipalName": [
+            "TWellick@ECORP.local"
+        ],
+        "whenChanged": [
+            "2026-11-22 04:22:40+00:00"
+        ],
+        "whenCreated": [
+            "2026-11-22 04:13:45+00:00"
+        ]
+    },
+    "dn": "CN=Tyrell Wellick,CN=Users,DC=ECORP,DC=local"
+},{
+    "attributes": {
+        "accountExpires": [
+            "9999-12-31 23:59:59.999999+00:00"
+        ],
+        "adminCount": [
+            1
+        ],
+        "badPasswordTime": [
+            "1601-01-01 00:00:00+00:00"
+        ],
+        "badPwdCount": [
+            0
+        ],
+        "cn": [
+            "krbtgt"
+        ],
+        "codePage": [
+            0
+        ],
+        "countryCode": [
+            0
+        ],
+        "dSCorePropagationData": [
+            "2026-11-22 04:22:40+00:00",
+            "2026-11-22 04:02:25+00:00",
+            "1601-01-01 00:04:16+00:00"
+        ],
+        "description": [
+            "Key Distribution Center Service Account"
+        ],
+        "distinguishedName": [
+            "CN=krbtgt,CN=Users,DC=ECORP,DC=local"
+        ],
+        "instanceType": [
+            4
+        ],
+        "isCriticalSystemObject": [
+            true
+        ],
+        "lastLogoff": [
+            "1601-01-01 00:00:00+00:00"
+        ],
+        "lastLogon": [
+            "1601-01-01 00:00:00+00:00"
+        ],
+        "logonCount": [
+            0
+        ],
+        "memberOf": [
+            "CN=Denied RODC Password Replication Group,OU=Groups,DC=ECORP,DC=local"
+        ],
+        "msDS-SupportedEncryptionTypes": [
+            0
+        ],
+        "name": [
+            "krbtgt"
+        ],
+        "objectCategory": [
+            "CN=Person,CN=Schema,CN=Configuration,DC=ECORP,DC=local"
+        ],
+        "objectClass": [
+            "top",
+            "person",
+            "organizationalPerson",
+            "user"
+        ],
+        "objectGUID": [
+            "{6ab99d56-f866-40db-b1f3-04bfdeba706e}"
+        ],
+        "objectSid": [
+            "S-1-5-21-1360590498-2050753370-4261172895-502"
+        ],
+        "primaryGroupID": [
+            513
+        ],
+        "pwdLastSet": [
+            "2026-11-22 04:02:25.256441+00:00"
+        ],
+        "sAMAccountName": [
+            "krbtgt"
+        ],
+        "sAMAccountType": [
+            805306368
+        ],
+        "servicePrincipalName": [
+            "kadmin/changepw"
+        ],
+        "showInAdvancedViewOnly": [
+            true
+        ],
+        "uSNChanged": [
+            16521
+        ],
+        "uSNCreated": [
+            12324
+        ],
+        "userAccountControl": [
+            514
+        ],
+        "whenChanged": [
+            "2026-11-22 04:22:40+00:00"
+        ],
+        "whenCreated": [
+            "2026-11-22 04:02:25+00:00"
+        ]
+    },
+    "dn": "CN=krbtgt,CN=Users,DC=ECORP,DC=local"
+},{
+    "attributes": {
+        "accountExpires": [
+            "9999-12-31 23:59:59.999999+00:00"
+        ],
+        "badPasswordTime": [
+            "1601-01-01 00:00:00+00:00"
+        ],
+        "badPwdCount": [
+            0
+        ],
+        "cn": [
+            "Guest"
+        ],
+        "codePage": [
+            0
+        ],
+        "countryCode": [
+            0
+        ],
+        "dSCorePropagationData": [
+            "2026-11-22 04:02:25+00:00",
+            "1601-01-01 00:00:01+00:00"
+        ],
+        "description": [
+            "Built-in account for guest access to the computer/domain"
+        ],
+        "distinguishedName": [
+            "CN=Guest,CN=Users,DC=ECORP,DC=local"
+        ],
+        "instanceType": [
+            4
+        ],
+        "isCriticalSystemObject": [
+            true
+        ],
+        "lastLogoff": [
+            "1601-01-01 00:00:00+00:00"
+        ],
+        "lastLogon": [
+            "1601-01-01 00:00:00+00:00"
+        ],
+        "logonCount": [
+            0
+        ],
+        "memberOf": [
+            "CN=Guests,CN=Builtin,DC=ECORP,DC=local"
+        ],
+        "name": [
+            "Guest"
+        ],
+        "objectCategory": [
+            "CN=Person,CN=Schema,CN=Configuration,DC=ECORP,DC=local"
+        ],
+        "objectClass": [
+            "top",
+            "person",
+            "organizationalPerson",
+            "user"
+        ],
+        "objectGUID": [
+            "{8bb4dbb0-dc2b-4e5d-9784-7c100d4eb97e}"
+        ],
+        "objectSid": [
+            "S-1-5-21-1360590498-2050753370-4261172895-501"
+        ],
+        "primaryGroupID": [
+            514
+        ],
+        "pwdLastSet": [
+            "1601-01-01 00:00:00+00:00"
+        ],
+        "sAMAccountName": [
+            "Guest"
+        ],
+        "sAMAccountType": [
+            805306368
+        ],
+        "uSNChanged": [
+            8197
+        ],
+        "uSNCreated": [
+            8197
+        ],
+        "userAccountControl": [
+            66082
+        ],
+        "whenChanged": [
+            "2026-11-22 04:01:43+00:00"
+        ],
+        "whenCreated": [
+            "2026-11-22 04:01:43+00:00"
+        ]
+    },
+    "dn": "CN=Guest,CN=Users,DC=ECORP,DC=local"
+},{
+    "attributes": {
+        "accountExpires": [
+            "9999-12-31 23:59:59.999999+00:00"
+        ],
+        "adminCount": [
+            1
+        ],
+        "badPasswordTime": [
+            "1601-01-01 00:00:00+00:00"
+        ],
+        "badPwdCount": [
+            0
+        ],
+        "cn": [
+            "Administrator"
+        ],
+        "codePage": [
+            0
+        ],
+        "countryCode": [
+            0
+        ],
+        "dSCorePropagationData": [
+            "2026-11-22 04:22:40+00:00",
+            "2026-11-22 04:22:40+00:00",
+            "2026-11-22 04:02:25+00:00",
+            "1601-01-01 18:12:16+00:00"
+        ],
+        "description": [
+            "Built-in account for administering the computer/domain"
+        ],
+        "distinguishedName": [
+            "CN=Administrator,CN=Users,DC=ECORP,DC=local"
+        ],
+        "instanceType": [
+            4
+        ],
+        "isCriticalSystemObject": [
+            true
+        ],
+        "lastLogoff": [
+            "1601-01-01 00:00:00+00:00"
+        ],
+        "lastLogon": [
+            "2026-11-23 04:55:41.288616+00:00"
+        ],
+        "lastLogonTimestamp": [
+            "2026-11-22 04:05:09.242622+00:00"
+        ],
+        "logonCount": [
+            19
+        ],
+        "memberOf": [
+            "CN=Group Policy Creator Owners,OU=Groups,DC=ECORP,DC=local",
+            "CN=Domain Admins,OU=Groups,DC=ECORP,DC=local",
+            "CN=Enterprise Admins,OU=Groups,DC=ECORP,DC=local",
+            "CN=Schema Admins,OU=Groups,DC=ECORP,DC=local",
+            "CN=Administrators,CN=Builtin,DC=ECORP,DC=local"
+        ],
+        "name": [
+            "Administrator"
+        ],
+        "objectCategory": [
+            "CN=Person,CN=Schema,CN=Configuration,DC=ECORP,DC=local"
+        ],
+        "objectClass": [
+            "top",
+            "person",
+            "organizationalPerson",
+            "user"
+        ],
+        "objectGUID": [
+            "{d1faf5f3-ae25-43c2-8527-d6e943dbdc59}"
+        ],
+        "objectSid": [
+            "S-1-5-21-1360590498-2050753370-4261172895-500"
+        ],
+        "primaryGroupID": [
+            513
+        ],
+        "pwdLastSet": [
+            "2026-11-21 18:04:22.955685+00:00"
+        ],
+        "sAMAccountName": [
+            "Administrator"
+        ],
+        "sAMAccountType": [
+            805306368
+        ],
+        "uSNChanged": [
+            16509
+        ],
+        "uSNCreated": [
+            8196
+        ],
+        "userAccountControl": [
+            66048
+        ],
+        "whenChanged": [
+            "2026-11-22 04:22:40+00:00"
+        ],
+        "whenCreated": [
+            "2026-11-22 04:01:43+00:00"
+        ]
+    },
+    "dn": "CN=Administrator,CN=Users,DC=ECORP,DC=local"
+}]

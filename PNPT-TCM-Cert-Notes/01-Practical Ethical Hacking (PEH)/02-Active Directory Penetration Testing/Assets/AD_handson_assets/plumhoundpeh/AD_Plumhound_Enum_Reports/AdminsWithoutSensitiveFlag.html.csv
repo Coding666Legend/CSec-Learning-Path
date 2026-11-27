@@ -1,0 +1,10 @@
+Group,User,DisplayName,Description,Enabled,PWDNeverExpire,TrustedToAuth,UncDelegation
+ENTERPRISE ADMINS@ECORP.LOCAL,TWELLICK@ECORP.LOCAL,Tyrell Wellick,,True,True,False,False
+DOMAIN ADMINS@ECORP.LOCAL,TWELLICK@ECORP.LOCAL,Tyrell Wellick,,True,True,False,False
+ADMINISTRATORS@ECORP.LOCAL,TWELLICK@ECORP.LOCAL,Tyrell Wellick,,True,True,False,False
+ADMINISTRATORS@ECORP.LOCAL,SQLSERVICE@ECORP.LOCAL,SQL Service,This is A Service Account. It's Password is SS@DA2022,True,True,False,False
+DOMAIN ADMINS@ECORP.LOCAL,SQLSERVICE@ECORP.LOCAL,SQL Service,This is A Service Account. It's Password is SS@DA2022,True,True,False,False
+ENTERPRISE ADMINS@ECORP.LOCAL,SQLSERVICE@ECORP.LOCAL,SQL Service,This is A Service Account. It's Password is SS@DA2022,True,True,False,False
+DOMAIN ADMINS@ECORP.LOCAL,ADMINISTRATOR@ECORP.LOCAL,,Built-in account for administering the computer/domain,True,True,False,False
+ADMINISTRATORS@ECORP.LOCAL,ADMINISTRATOR@ECORP.LOCAL,,Built-in account for administering the computer/domain,True,True,False,False
+ENTERPRISE ADMINS@ECORP.LOCAL,ADMINISTRATOR@ECORP.LOCAL,,Built-in account for administering the computer/domain,True,True,False,False

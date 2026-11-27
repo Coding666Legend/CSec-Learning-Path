@@ -1,0 +1,984 @@
+{
+  "data": [
+    {
+      "ObjectIdentifier": "49B61615-1759-42FF-9EA7-A792A5982636",
+      "Properties": {
+        "domain": "ECORP.LOCAL",
+        "name": "WMIGPO@ECORP.LOCAL",
+        "distinguishedname": "CN=WMIGPO,CN=WMIPOLICY,CN=SYSTEM,DC=ECORP,DC=LOCAL",
+        "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+        "highvalue": false,
+        "description": "",
+        "whencreated": 1795320103
+      },
+      "IsDeleted": false,
+      "IsACLProtected": false,
+      "Aces": [
+        {
+          "RightName": "Owns",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": true,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": true,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        }
+      ],
+      "ChildObjects": []
+    },
+    {
+      "ObjectIdentifier": "B6E2815C-7020-4091-AB7C-8906B1612B34",
+      "Properties": {
+        "domain": "ECORP.LOCAL",
+        "name": "WMIPOLICY@ECORP.LOCAL",
+        "distinguishedname": "CN=WMIPOLICY,CN=SYSTEM,DC=ECORP,DC=LOCAL",
+        "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+        "highvalue": false,
+        "description": "",
+        "whencreated": 1795320103
+      },
+      "IsDeleted": false,
+      "IsACLProtected": true,
+      "Aces": [
+        {
+          "RightName": "Owns",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        }
+      ],
+      "ChildObjects": []
+    },
+    {
+      "ObjectIdentifier": "03C52DB6-8B0E-43D1-9A88-BA988380082F",
+      "Properties": {
+        "domain": "ECORP.LOCAL",
+        "name": "COMPARTITIONSETS@ECORP.LOCAL",
+        "distinguishedname": "CN=COMPARTITIONSETS,CN=SYSTEM,DC=ECORP,DC=LOCAL",
+        "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+        "highvalue": false,
+        "description": "",
+        "whencreated": 1795320103
+      },
+      "IsDeleted": false,
+      "IsACLProtected": false,
+      "Aces": [
+        {
+          "RightName": "Owns",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": true,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        }
+      ],
+      "ChildObjects": []
+    },
+    {
+      "ObjectIdentifier": "333026B4-08CF-4D03-B5AD-3BB1D636EBF2",
+      "Properties": {
+        "domain": "ECORP.LOCAL",
+        "name": "POLICYTYPE@ECORP.LOCAL",
+        "distinguishedname": "CN=POLICYTYPE,CN=WMIPOLICY,CN=SYSTEM,DC=ECORP,DC=LOCAL",
+        "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+        "highvalue": false,
+        "description": "",
+        "whencreated": 1795320103
+      },
+      "IsDeleted": false,
+      "IsACLProtected": false,
+      "Aces": [
+        {
+          "RightName": "Owns",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": true,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": true,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        }
+      ],
+      "ChildObjects": []
+    },
+    {
+      "ObjectIdentifier": "C7A963F9-8ECD-4091-9C50-F8CDE7174E45",
+      "Properties": {
+        "domain": "ECORP.LOCAL",
+        "name": "POLICYTEMPLATE@ECORP.LOCAL",
+        "distinguishedname": "CN=POLICYTEMPLATE,CN=WMIPOLICY,CN=SYSTEM,DC=ECORP,DC=LOCAL",
+        "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+        "highvalue": false,
+        "description": "",
+        "whencreated": 1795320103
+      },
+      "IsDeleted": false,
+      "IsACLProtected": false,
+      "Aces": [
+        {
+          "RightName": "Owns",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": true,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": true,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        }
+      ],
+      "ChildObjects": []
+    },
+    {
+      "ObjectIdentifier": "6EB2CFED-56F6-496A-88A8-AAF364F6C488",
+      "Properties": {
+        "domain": "ECORP.LOCAL",
+        "name": "COMPARTITIONS@ECORP.LOCAL",
+        "distinguishedname": "CN=COMPARTITIONS,CN=SYSTEM,DC=ECORP,DC=LOCAL",
+        "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+        "highvalue": false,
+        "description": "",
+        "whencreated": 1795320103
+      },
+      "IsDeleted": false,
+      "IsACLProtected": false,
+      "Aces": [
+        {
+          "RightName": "Owns",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": true,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        }
+      ],
+      "ChildObjects": []
+    },
+    {
+      "ObjectIdentifier": "C854DA6E-9228-40DE-B8AB-9CE25B2DA841",
+      "Properties": {
+        "domain": "ECORP.LOCAL",
+        "name": "ADMINSDHOLDER@ECORP.LOCAL",
+        "distinguishedname": "CN=ADMINSDHOLDER,CN=SYSTEM,DC=ECORP,DC=LOCAL",
+        "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+        "highvalue": false,
+        "description": "",
+        "whencreated": 1795320103
+      },
+      "IsDeleted": false,
+      "IsACLProtected": true,
+      "Aces": [
+        {
+          "RightName": "Owns",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": false,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": false,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        }
+      ],
+      "ChildObjects": []
+    },
+    {
+      "ObjectIdentifier": "82E25F2E-E456-4CA7-915A-EAF1CB0266B3",
+      "Properties": {
+        "domain": "ECORP.LOCAL",
+        "name": "RAS AND IAS SERVERS ACCESS CHECK@ECORP.LOCAL",
+        "distinguishedname": "CN=RAS AND IAS SERVERS ACCESS CHECK,CN=SYSTEM,DC=ECORP,DC=LOCAL",
+        "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+        "highvalue": false,
+        "description": "",
+        "whencreated": 1795320103
+      },
+      "IsDeleted": false,
+      "IsACLProtected": false,
+      "Aces": [
+        {
+          "RightName": "Owns",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-553",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-553",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": true,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        }
+      ],
+      "ChildObjects": []
+    },
+    {
+      "ObjectIdentifier": "561C42C2-E33A-458D-BF5E-C91024B99AF5",
+      "Properties": {
+        "domain": "ECORP.LOCAL",
+        "name": "POLICIES@ECORP.LOCAL",
+        "distinguishedname": "CN=POLICIES,CN=SYSTEM,DC=ECORP,DC=LOCAL",
+        "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+        "highvalue": false,
+        "description": "",
+        "whencreated": 1795320103
+      },
+      "IsDeleted": false,
+      "IsACLProtected": false,
+      "Aces": [
+        {
+          "RightName": "Owns",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": true,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        }
+      ],
+      "ChildObjects": []
+    },
+    {
+      "ObjectIdentifier": "D4DC1B61-46E3-43D2-80DE-26580FCA511B",
+      "Properties": {
+        "domain": "ECORP.LOCAL",
+        "name": "MEETINGS@ECORP.LOCAL",
+        "distinguishedname": "CN=MEETINGS,CN=SYSTEM,DC=ECORP,DC=LOCAL",
+        "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+        "highvalue": false,
+        "description": "",
+        "whencreated": 1795320103
+      },
+      "IsDeleted": false,
+      "IsACLProtected": false,
+      "Aces": [
+        {
+          "RightName": "Owns",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": true,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        }
+      ],
+      "ChildObjects": []
+    },
+    {
+      "ObjectIdentifier": "A725CA15-4179-4D2E-AFD9-93E9D74C2A0B",
+      "Properties": {
+        "domain": "ECORP.LOCAL",
+        "name": "WINSOCKSERVICES@ECORP.LOCAL",
+        "distinguishedname": "CN=WINSOCKSERVICES,CN=SYSTEM,DC=ECORP,DC=LOCAL",
+        "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+        "highvalue": false,
+        "description": "",
+        "whencreated": 1795320103
+      },
+      "IsDeleted": false,
+      "IsACLProtected": false,
+      "Aces": [
+        {
+          "RightName": "Owns",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": true,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        }
+      ],
+      "ChildObjects": []
+    },
+    {
+      "ObjectIdentifier": "E0E8897B-C1D2-4EED-B1BF-B3BB13448ED4",
+      "Properties": {
+        "domain": "ECORP.LOCAL",
+        "name": "MANAGED SERVICE ACCOUNTS@ECORP.LOCAL",
+        "distinguishedname": "CN=MANAGED SERVICE ACCOUNTS,DC=ECORP,DC=LOCAL",
+        "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+        "highvalue": false,
+        "description": "Default container for managed service accounts",
+        "whencreated": 1795320103
+      },
+      "IsDeleted": false,
+      "IsACLProtected": false,
+      "Aces": [
+        {
+          "RightName": "Owns",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": true,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        }
+      ],
+      "ChildObjects": []
+    },
+    {
+      "ObjectIdentifier": "7E7ED820-AA01-4C23-B3DC-7DAF0043B432",
+      "Properties": {
+        "domain": "ECORP.LOCAL",
+        "name": "MICROSOFT@ECORP.LOCAL",
+        "distinguishedname": "CN=MICROSOFT,CN=PROGRAM DATA,DC=ECORP,DC=LOCAL",
+        "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+        "highvalue": false,
+        "description": "Default location for storage of Microsoft application data.",
+        "whencreated": 1795320103
+      },
+      "IsDeleted": false,
+      "IsACLProtected": false,
+      "Aces": [
+        {
+          "RightName": "Owns",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": true,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        }
+      ],
+      "ChildObjects": []
+    },
+    {
+      "ObjectIdentifier": "F84DAB71-075C-49A5-B314-D8FCC6B51DAC",
+      "Properties": {
+        "domain": "ECORP.LOCAL",
+        "name": "PROGRAM DATA@ECORP.LOCAL",
+        "distinguishedname": "CN=PROGRAM DATA,DC=ECORP,DC=LOCAL",
+        "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+        "highvalue": false,
+        "description": "Default location for storage of application data.",
+        "whencreated": 1795320103
+      },
+      "IsDeleted": false,
+      "IsACLProtected": false,
+      "Aces": [
+        {
+          "RightName": "Owns",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": true,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        }
+      ],
+      "ChildObjects": []
+    },
+    {
+      "ObjectIdentifier": "E6AF0173-22D8-4450-9894-917D3F344D64",
+      "Properties": {
+        "domain": "ECORP.LOCAL",
+        "name": "FOREIGNSECURITYPRINCIPALS@ECORP.LOCAL",
+        "distinguishedname": "CN=FOREIGNSECURITYPRINCIPALS,DC=ECORP,DC=LOCAL",
+        "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+        "highvalue": false,
+        "description": "Default container for security identifiers (SIDs) associated with objects from external, trusted domains",
+        "whencreated": 1795320103
+      },
+      "IsDeleted": false,
+      "IsACLProtected": false,
+      "Aces": [
+        {
+          "RightName": "Owns",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": true,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        }
+      ],
+      "ChildObjects": []
+    },
+    {
+      "ObjectIdentifier": "6626C9DC-6AB0-4BEC-B576-47122E40EDB9",
+      "Properties": {
+        "domain": "ECORP.LOCAL",
+        "name": "SYSTEM@ECORP.LOCAL",
+        "distinguishedname": "CN=SYSTEM,DC=ECORP,DC=LOCAL",
+        "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+        "highvalue": false,
+        "description": "Builtin system settings",
+        "whencreated": 1795320103
+      },
+      "IsDeleted": false,
+      "IsACLProtected": false,
+      "Aces": [
+        {
+          "RightName": "Owns",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": true,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        }
+      ],
+      "ChildObjects": []
+    },
+    {
+      "ObjectIdentifier": "8988033A-6F1B-4DA0-BD78-EF829467B912",
+      "Properties": {
+        "domain": "ECORP.LOCAL",
+        "name": "COMPUTERS@ECORP.LOCAL",
+        "distinguishedname": "CN=COMPUTERS,DC=ECORP,DC=LOCAL",
+        "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+        "highvalue": false,
+        "description": "Default container for upgraded computer accounts",
+        "whencreated": 1795320103
+      },
+      "IsDeleted": false,
+      "IsACLProtected": false,
+      "Aces": [
+        {
+          "RightName": "Owns",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": true,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        }
+      ],
+      "ChildObjects": [
+        {
+          "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-1107",
+          "ObjectType": "Computer"
+        },
+        {
+          "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-1108",
+          "ObjectType": "Computer"
+        }
+      ]
+    },
+    {
+      "ObjectIdentifier": "99B81E6C-52DD-40DD-AA85-0079966AC47A",
+      "Properties": {
+        "domain": "ECORP.LOCAL",
+        "name": "USERS@ECORP.LOCAL",
+        "distinguishedname": "CN=USERS,DC=ECORP,DC=LOCAL",
+        "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+        "highvalue": false,
+        "description": "Default container for upgraded user accounts",
+        "whencreated": 1795320103
+      },
+      "IsDeleted": false,
+      "IsACLProtected": false,
+      "Aces": [
+        {
+          "RightName": "Owns",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": true,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteOwner",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "WriteDacl",
+          "IsInherited": true,
+          "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+          "PrincipalType": "Group"
+        }
+      ],
+      "ChildObjects": [
+        {
+          "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-1103",
+          "ObjectType": "User"
+        },
+        {
+          "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-1104",
+          "ObjectType": "User"
+        },
+        {
+          "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-502",
+          "ObjectType": "User"
+        },
+        {
+          "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-501",
+          "ObjectType": "User"
+        },
+        {
+          "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-1105",
+          "ObjectType": "User"
+        },
+        {
+          "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-1106",
+          "ObjectType": "User"
+        },
+        {
+          "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-500",
+          "ObjectType": "User"
+        }
+      ]
+    },
+    {
+      "ObjectIdentifier": "7FB90BE6-E57A-4CE0-BEC5-776CC0293A32",
+      "Properties": {
+        "domain": "ECORP.LOCAL",
+        "name": "SOM@ECORP.LOCAL",
+        "distinguishedname": "CN=SOM,CN=WMIPOLICY,CN=SYSTEM,DC=ECORP,DC=LOCAL",
+        "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+        "highvalue": false,
+        "description": "",
+        "whencreated": 1795320103
+      },
+      "IsDeleted": false,
+      "IsACLProtected": true,
+      "Aces": [
+        {
+          "RightName": "Owns",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+          "PrincipalType": "Group"
+        },
+        {
+          "RightName": "GenericAll",
+          "IsInherited": false,
+          "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+          "PrincipalType": "Group"
+        }
+      ],
+      "ChildObjects": []
+    }
+  ],
+  "meta": { "methods": 0, "type": "containers", "count": 19, "version": 5 }
+}

@@ -1,0 +1,10 @@
+Name,DisplayName,Enabled,HighValue,Description,Title,PWDNeverExpires,PWDNotReqd,Sensitive,AdminCount,SPN,PWDLastSet,LastLogonTimeStamp
+TWELLICK@ECORP.LOCAL,Tyrell Wellick,True,,,,True,False,False,True,[],2026-11-22T04:13:45Z,1969-12-31T23:59:59Z
+SQLSERVICE@ECORP.LOCAL,SQL Service,True,,This is A Service Account. It's Password is SS@DA2022,,True,False,False,True,['EvilCorp-DC/SQLService.ECORP.local:60111'],2026-11-22T04:20:48Z,1969-12-31T23:59:59Z
+KRBTGT@ECORP.LOCAL,,False,,Key Distribution Center Service Account,,False,False,False,True,['kadmin/changepw'],2026-11-22T04:02:25Z,1969-12-31T23:59:59Z
+GUEST@ECORP.LOCAL,,False,,Built-in account for guest access to the computer/domain,,True,True,False,False,[],1970-01-01T00:00:00Z,1969-12-31T23:59:59Z
+EALDERSON@ECORP.LOCAL,Elliot Alderson,True,,,,True,False,False,False,[],2026-11-22T04:25:04Z,2026-11-22T19:26:44Z
+DALDERSON@ECORP.LOCAL,Darlene Alderson,True,,,,True,False,False,False,[],2026-11-22T04:26:21Z,2026-11-22T19:27:04Z
+ADMINISTRATOR@ECORP.LOCAL,,True,,Built-in account for administering the computer/domain,,True,False,False,True,[],2026-11-21T18:04:22Z,2026-11-22T04:05:09Z
+,,,,,,,,,,,1970-01-01T00:00:00Z,1970-01-01T00:00:00Z
+NT AUTHORITY@ECORP.LOCAL,,,,,,,,,,,1970-01-01T00:00:00Z,1970-01-01T00:00:00Z

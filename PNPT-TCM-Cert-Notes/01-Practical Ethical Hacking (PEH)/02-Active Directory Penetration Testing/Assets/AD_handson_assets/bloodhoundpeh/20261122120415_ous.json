@@ -1,0 +1,237 @@
+{
+    "data": [
+        {
+            "ObjectIdentifier": "7D5F1DE7-EF42-436D-BC4C-8DCB79BB5946",
+            "Properties": {
+                "domain": "ECORP.LOCAL",
+                "name": "DOMAIN CONTROLLERS@ECORP.LOCAL",
+                "distinguishedname": "OU=DOMAIN CONTROLLERS,DC=ECORP,DC=LOCAL",
+                "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+                "highvalue": false,
+                "blocksinheritance": false,
+                "description": "Default container for domain controllers",
+                "whencreated": 1795320103
+            },
+            "IsDeleted": false,
+            "IsACLProtected": false,
+            "Aces": [
+                {
+                    "RightName": "Owns",
+                    "IsInherited": false,
+                    "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "GenericWrite",
+                    "IsInherited": false,
+                    "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "WriteOwner",
+                    "IsInherited": false,
+                    "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "WriteDacl",
+                    "IsInherited": false,
+                    "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "GenericAll",
+                    "IsInherited": true,
+                    "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "GenericWrite",
+                    "IsInherited": true,
+                    "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "WriteOwner",
+                    "IsInherited": true,
+                    "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "WriteDacl",
+                    "IsInherited": true,
+                    "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group"
+                }
+            ],
+            "Links": [
+                {
+                    "IsEnforced": false,
+                    "GUID": "0C0536B3-1829-4B94-B747-470F04794E1D"
+                }
+            ],
+            "ChildObjects": [
+                {
+                    "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-1000",
+                    "ObjectType": "Computer"
+                }
+            ],
+            "GPOChanges": {
+                "AffectedComputers": [],
+                "DcomUsers": [],
+                "LocalAdmins": [],
+                "PSRemoteUsers": [],
+                "RemoteDesktopUsers": []
+            }
+        },
+        {
+            "ObjectIdentifier": "E5228CAB-E8F2-4DC7-85CC-5379A1AA28F5",
+            "Properties": {
+                "domain": "ECORP.LOCAL",
+                "name": "GROUPS@ECORP.LOCAL",
+                "distinguishedname": "OU=GROUPS,DC=ECORP,DC=LOCAL",
+                "domainsid": "S-1-5-21-1360590498-2050753370-4261172895",
+                "highvalue": false,
+                "blocksinheritance": false,
+                "description": null,
+                "whencreated": 1795320637
+            },
+            "IsDeleted": false,
+            "IsACLProtected": false,
+            "Aces": [
+                {
+                    "RightName": "Owns",
+                    "IsInherited": false,
+                    "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "GenericAll",
+                    "IsInherited": false,
+                    "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-512",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "GenericAll",
+                    "IsInherited": true,
+                    "PrincipalSID": "S-1-5-21-1360590498-2050753370-4261172895-519",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "GenericWrite",
+                    "IsInherited": true,
+                    "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "WriteOwner",
+                    "IsInherited": true,
+                    "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group"
+                },
+                {
+                    "RightName": "WriteDacl",
+                    "IsInherited": true,
+                    "PrincipalSID": "ECORP.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group"
+                }
+            ],
+            "Links": [],
+            "ChildObjects": [
+                {
+                    "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-518",
+                    "ObjectType": "Group"
+                },
+                {
+                    "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-521",
+                    "ObjectType": "Group"
+                },
+                {
+                    "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-553",
+                    "ObjectType": "Group"
+                },
+                {
+                    "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-525",
+                    "ObjectType": "Group"
+                },
+                {
+                    "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-526",
+                    "ObjectType": "Group"
+                },
+                {
+                    "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-520",
+                    "ObjectType": "Group"
+                },
+                {
+                    "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-498",
+                    "ObjectType": "Group"
+                },
+                {
+                    "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-527",
+                    "ObjectType": "Group"
+                },
+                {
+                    "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-519",
+                    "ObjectType": "Group"
+                },
+                {
+                    "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-513",
+                    "ObjectType": "Group"
+                },
+                {
+                    "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-514",
+                    "ObjectType": "Group"
+                },
+                {
+                    "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-516",
+                    "ObjectType": "Group"
+                },
+                {
+                    "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-515",
+                    "ObjectType": "Group"
+                },
+                {
+                    "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-512",
+                    "ObjectType": "Group"
+                },
+                {
+                    "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-1102",
+                    "ObjectType": "Group"
+                },
+                {
+                    "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-1101",
+                    "ObjectType": "Group"
+                },
+                {
+                    "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-572",
+                    "ObjectType": "Group"
+                },
+                {
+                    "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-522",
+                    "ObjectType": "Group"
+                },
+                {
+                    "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-517",
+                    "ObjectType": "Group"
+                },
+                {
+                    "ObjectIdentifier": "S-1-5-21-1360590498-2050753370-4261172895-571",
+                    "ObjectType": "Group"
+                }
+            ],
+            "GPOChanges": {
+                "AffectedComputers": [],
+                "DcomUsers": [],
+                "LocalAdmins": [],
+                "PSRemoteUsers": [],
+                "RemoteDesktopUsers": []
+            }
+        }
+    ],
+    "meta": {
+        "methods": 0,
+        "type": "ous",
+        "count": 2,
+        "version": 5
+    }
+}

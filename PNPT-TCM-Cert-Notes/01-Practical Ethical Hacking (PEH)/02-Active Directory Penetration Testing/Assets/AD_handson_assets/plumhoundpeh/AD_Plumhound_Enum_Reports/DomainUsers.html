@@ -1,0 +1,41 @@
+<HTML><head><style>
+table {
+	border-collapse: separate;
+	border-spacing: 0;
+}
+
+</style></head><Body><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery.tablesorter/2.31.3/css/theme.blue.min.css" integrity="sha512-jJ9r3lTLaH5XXa9ZOsCQU8kLvxdAVzyTWO/pnzdZrshJQfnw1oevJFpoyCDr7K1lqt1hUgqoxA5e2PctVtlSTg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.tablesorter/2.31.3/js/jquery.tablesorter.min.js" integrity="sha512-qzgd5cYSZcosqpzpn7zF2ZId8f/8CHmFKZ8j7mU4OUXTNRd5g+ZHBPsgKEwoqxCtdQvExE5LprwwPAgoicguNg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.tablesorter/2.31.3/js/jquery.tablesorter.widgets.min.js" integrity="sha512-dj/9K5GRIEZu+Igm9tC16XPOTz0RdPk9FGxfZxShWf65JJNU2TjbElGjuOo3EhwAJRPhJxwEJ5b+/Ouo+VqZdQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script>$(function(){$("table").tablesorter({theme:"blue",widgets:["zebra","filter","resizable"],ignoreCase:!0})});</script>
+
+<h1>Domain User Accounts</h1>
+<tt>Report Date: 2026-11-22 13:29:10</tt>
+<hr />
+<tt>Total Rows: <span class="total-rows">  </span><br>
+Filtered Rows:  <span class="filter-rows"> </span>
+</tt>
+<table>
+<thead>
+<tr><th>Name                     </th><th>DisplayName     </th><th>Enabled  </th><th>HighValue  </th><th>Description                                             </th><th>Title  </th><th>PWDNeverExpires  </th><th>PWDNotReqd  </th><th>Sensitive  </th><th>AdminCount  </th><th>SPN                                         </th><th>PWDLastSet          </th><th>LastLogonTimeStamp  </th></tr>
+</thead>
+<tbody>
+<tr><td>TWELLICK@ECORP.LOCAL     </td><td>Tyrell Wellick  </td><td>True     </td><td>           </td><td>                                                        </td><td>       </td><td>True             </td><td>False       </td><td>False      </td><td>True        </td><td>[]                                          </td><td>2026-11-22T04:13:45Z</td><td>1969-12-31T23:59:59Z</td></tr>
+<tr><td>SQLSERVICE@ECORP.LOCAL   </td><td>SQL Service     </td><td>True     </td><td>           </td><td>This is A Service Account. It&#x27;s Password is SS@DA2022   </td><td>       </td><td>True             </td><td>False       </td><td>False      </td><td>True        </td><td>[&#x27;EvilCorp-DC/SQLService.ECORP.local:60111&#x27;]</td><td>2026-11-22T04:20:48Z</td><td>1969-12-31T23:59:59Z</td></tr>
+<tr><td>KRBTGT@ECORP.LOCAL       </td><td>                </td><td>False    </td><td>           </td><td>Key Distribution Center Service Account                 </td><td>       </td><td>False            </td><td>False       </td><td>False      </td><td>True        </td><td>[&#x27;kadmin/changepw&#x27;]                         </td><td>2026-11-22T04:02:25Z</td><td>1969-12-31T23:59:59Z</td></tr>
+<tr><td>GUEST@ECORP.LOCAL        </td><td>                </td><td>False    </td><td>           </td><td>Built-in account for guest access to the computer/domain</td><td>       </td><td>True             </td><td>True        </td><td>False      </td><td>False       </td><td>[]                                          </td><td>1970-01-01T00:00:00Z</td><td>1969-12-31T23:59:59Z</td></tr>
+<tr><td>EALDERSON@ECORP.LOCAL    </td><td>Elliot Alderson </td><td>True     </td><td>           </td><td>                                                        </td><td>       </td><td>True             </td><td>False       </td><td>False      </td><td>False       </td><td>[]                                          </td><td>2026-11-22T04:25:04Z</td><td>2026-11-22T19:26:44Z</td></tr>
+<tr><td>DALDERSON@ECORP.LOCAL    </td><td>Darlene Alderson</td><td>True     </td><td>           </td><td>                                                        </td><td>       </td><td>True             </td><td>False       </td><td>False      </td><td>False       </td><td>[]                                          </td><td>2026-11-22T04:26:21Z</td><td>2026-11-22T19:27:04Z</td></tr>
+<tr><td>ADMINISTRATOR@ECORP.LOCAL</td><td>                </td><td>True     </td><td>           </td><td>Built-in account for administering the computer/domain  </td><td>       </td><td>True             </td><td>False       </td><td>False      </td><td>True        </td><td>[]                                          </td><td>2026-11-21T18:04:22Z</td><td>2026-11-22T04:05:09Z</td></tr>
+<tr><td>                         </td><td>                </td><td>         </td><td>           </td><td>                                                        </td><td>       </td><td>                 </td><td>            </td><td>           </td><td>            </td><td>                                            </td><td>1970-01-01T00:00:00Z</td><td>1970-01-01T00:00:00Z</td></tr>
+<tr><td>NT AUTHORITY@ECORP.LOCAL </td><td>                </td><td>         </td><td>           </td><td>                                                        </td><td>       </td><td>                 </td><td>            </td><td>           </td><td>            </td><td>                                            </td><td>1970-01-01T00:00:00Z</td><td>1970-01-01T00:00:00Z</td></tr>
+</tbody>
+</table><br><div style='width:50%; display:inline-block;'><tt><u>Cypher Query</u>:<br>MATCH (n:User) RETURN n.name as Name,n.displayname as DisplayName,n.enabled as Enabled, n.highvalue as HighValue,  n.description as Description, n.title as Title, n.pwdneverexpires as PWDNeverExpires, n.passwordnotreqd as PWDNotReqd, n.sensitive as Sensitive, n.admincount as AdminCount, n.serviceprincipalnames as SPN, toString(datetime({epochSeconds: ToInteger(coalesce(n.pwdlastset,0))})) as PWDLastSet, toString(datetime({epochSeconds: ToInteger(coalesce(n.lastlogontimestamp,0))})) as LastLogonTimeStamp</tt></div><script>$("table").bind("filterInit filterEnd pagerComplete",function(t,l){$("span.filter-rows").html(l.filteredRows),$("span.total-rows").html(l.totalRows)});</script>
+<hr />
+<br /><tt>Report Title: Domain User Accounts</tt>
+<br /><tt>Report Date: 2026-11-22 13:29:10</tt>
+<br /><tt>Produced by <a href="https://github.com/PlumHound">PlumHound</a>
+<br /><tt>Special thanks to <a href="https://www.defensiveorigins.com">Defensive Origins</a> and <a href="https://www.blackhillsinfosec.com">Black Hills Information Security</a>
+<br />
+</body></html>

@@ -1,0 +1,170 @@
+[{
+    "attributes": {
+        "auditingPolicy": [
+            "\u0000\u0001"
+        ],
+        "creationTime": [
+            "2026-11-23 04:29:31.561150+00:00"
+        ],
+        "dSASignature": [
+            {
+                "encoded": "AQAAACgAAAAAAAAAAAAAAAAAAAAAAAAA0JMIblPnnECk0BR1IntDkQ==",
+                "encoding": "base64"
+            }
+        ],
+        "dSCorePropagationData": [
+            "1601-01-01 00:00:00+00:00"
+        ],
+        "dc": [
+            "ECORP"
+        ],
+        "distinguishedName": [
+            "DC=ECORP,DC=local"
+        ],
+        "fSMORoleOwner": [
+            "CN=NTDS Settings,CN=EVILCORP-DC,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=ECORP,DC=local"
+        ],
+        "forceLogoff": [
+            -9223372036854775808
+        ],
+        "gPLink": [
+            "[LDAP://cn={3FC784D0-3B40-4011-9F8C-9E7DCDE5B654},cn=policies,cn=system,DC=ECORP,DC=local;2][LDAP://CN={31B2F340-016D-11D2-945F-00C04FB984F9},CN=Policies,CN=System,DC=ECORP,DC=local;0]"
+        ],
+        "instanceType": [
+            5
+        ],
+        "isCriticalSystemObject": [
+            true
+        ],
+        "lockOutObservationWindow": [
+            "0:30:00"
+        ],
+        "lockoutDuration": [
+            "0:30:00"
+        ],
+        "lockoutThreshold": [
+            0
+        ],
+        "masteredBy": [
+            "CN=NTDS Settings,CN=EVILCORP-DC,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=ECORP,DC=local"
+        ],
+        "maxPwdAge": [
+            "42 days, 0:00:00"
+        ],
+        "minPwdAge": [
+            "1 day, 0:00:00"
+        ],
+        "minPwdLength": [
+            7
+        ],
+        "modifiedCount": [
+            1
+        ],
+        "modifiedCountAtLastProm": [
+            0
+        ],
+        "ms-DS-MachineAccountQuota": [
+            10
+        ],
+        "msDS-AllUsersTrustQuota": [
+            1000
+        ],
+        "msDS-Behavior-Version": [
+            7
+        ],
+        "msDS-ExpirePasswordsOnSmartCardOnlyAccounts": [
+            true
+        ],
+        "msDS-IsDomainFor": [
+            "CN=NTDS Settings,CN=EVILCORP-DC,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=ECORP,DC=local"
+        ],
+        "msDS-NcType": [
+            0
+        ],
+        "msDS-PerUserTrustQuota": [
+            1
+        ],
+        "msDS-PerUserTrustTombstonesQuota": [
+            10
+        ],
+        "msDs-masteredBy": [
+            "CN=NTDS Settings,CN=EVILCORP-DC,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=ECORP,DC=local"
+        ],
+        "nTMixedDomain": [
+            0
+        ],
+        "name": [
+            "ECORP"
+        ],
+        "nextRid": [
+            1000
+        ],
+        "objectCategory": [
+            "CN=Domain-DNS,CN=Schema,CN=Configuration,DC=ECORP,DC=local"
+        ],
+        "objectClass": [
+            "top",
+            "domain",
+            "domainDNS"
+        ],
+        "objectGUID": [
+            "{08953d10-c985-4708-be11-94706dd2ef25}"
+        ],
+        "objectSid": [
+            "S-1-5-21-1360590498-2050753370-4261172895"
+        ],
+        "otherWellKnownObjects": [
+            "B:32:683A24E2E8164BD3AF86AC3C2CF3F981:CN=Keys,DC=ECORP,DC=local",
+            "B:32:1EB93889E40C45DF9F0C64D23BBB6237:CN=Managed Service Accounts,DC=ECORP,DC=local"
+        ],
+        "pwdHistoryLength": [
+            24
+        ],
+        "pwdProperties": [
+            1
+        ],
+        "rIDManagerReference": [
+            "CN=RID Manager$,CN=System,DC=ECORP,DC=local"
+        ],
+        "serverState": [
+            1
+        ],
+        "subRefs": [
+            "DC=ForestDnsZones,DC=ECORP,DC=local",
+            "DC=DomainDnsZones,DC=ECORP,DC=local",
+            "CN=Configuration,DC=ECORP,DC=local"
+        ],
+        "systemFlags": [
+            -1946157056
+        ],
+        "uASCompat": [
+            0
+        ],
+        "uSNChanged": [
+            28680
+        ],
+        "uSNCreated": [
+            4099
+        ],
+        "wellKnownObjects": [
+            "B:32:6227F0AF1FC2410D8E3BB10615BB5B0F:CN=NTDS Quotas,DC=ECORP,DC=local",
+            "B:32:F4BE92A4C777485E878E9421D53087DB:CN=Microsoft,CN=Program Data,DC=ECORP,DC=local",
+            "B:32:09460C08AE1E4A4EA0F64AEE7DAA1E5A:CN=Program Data,DC=ECORP,DC=local",
+            "B:32:22B70C67D56E4EFB91E9300FCA3DC1AA:CN=ForeignSecurityPrincipals,DC=ECORP,DC=local",
+            "B:32:18E2EA80684F11D2B9AA00C04F79F805:CN=Deleted Objects,DC=ECORP,DC=local",
+            "B:32:2FBAC1870ADE11D297C400C04FD8D5CD:CN=Infrastructure,DC=ECORP,DC=local",
+            "B:32:AB8153B7768811D1ADED00C04FD8D5CD:CN=LostAndFound,DC=ECORP,DC=local",
+            "B:32:AB1D30F3768811D1ADED00C04FD8D5CD:CN=System,DC=ECORP,DC=local",
+            "B:32:A361B2FFFFD211D1AA4B00C04FD7D83A:OU=Domain Controllers,DC=ECORP,DC=local",
+            "B:32:AA312825768811D1ADED00C04FD8D5CD:CN=Computers,DC=ECORP,DC=local",
+            "B:32:A9D1CA15768811D1ADED00C04FD8D5CD:CN=Users,DC=ECORP,DC=local"
+        ],
+        "whenChanged": [
+            "2026-11-23 04:29:31+00:00"
+        ],
+        "whenCreated": [
+            "2026-11-22 04:01:40+00:00"
+        ]
+    },
+    "dn": "DC=ECORP,DC=local"
+}]

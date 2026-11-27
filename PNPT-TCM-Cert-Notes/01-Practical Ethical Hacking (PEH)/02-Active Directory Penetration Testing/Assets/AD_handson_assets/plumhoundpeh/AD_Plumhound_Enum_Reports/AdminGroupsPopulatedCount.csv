@@ -1,0 +1,5 @@
+Group,Description,Members
+ADMINISTRATORS@ECORP.LOCAL,Administrators have complete and unrestricted access to the computer/domain,5
+DOMAIN ADMINS@ECORP.LOCAL,Designated administrators of the domain,3
+ENTERPRISE ADMINS@ECORP.LOCAL,Designated administrators of the enterprise,3
+SCHEMA ADMINS@ECORP.LOCAL,Designated administrators of the schema,3
