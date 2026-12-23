@@ -103,7 +103,7 @@ llmnr -> EAlderson hash -> cracked -> sprayed/pass the password -> found new log
 # Kerberoasting Attacks
 Kerberoasting is an Active Directory attack that requests Kerberos service tickets (TGS) for accounts associated with Service Principal Names (SPNs) aka Service Accounts (here, SQLService). The ticket data can be extracted and cracked offline using tools like **Hashcat**, potentially revealing weak service account passwords and enabling privilege escalation or lateral movement.
 
-![[Kerberoasting Attack Path.png]]
+![Kerberoasting Attack Path](Assets/Kerberoasting%20Attack%20Path.png)
 
 > Domain Controller (DC)
 > Ticket Granting Ticket (TGT)
@@ -268,7 +268,7 @@ Hands-on:
 	pop a new terminal in kali and run....
 	`impacket-secretsdump ECORP.local/phillip:'PP@DA2022'@192.168.122.75`
 	This is pointing to Domain Controller, it will only dump secrets if the user is a part of Domain Admins group (which it is)
-![[192.168.122.75.secretsdump_via_ImpersonateUser-phillip.png]]
+![Secretsdump output](Assets/192.168.122.75.secretsdump_via_ImpersonateUser-phillip.png)
 
 
 #### Token Impersonation Mitigation Strategies -

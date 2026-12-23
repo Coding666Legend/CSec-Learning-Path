@@ -23,7 +23,7 @@ Hands-on :
 3. Check the Events of your responder
 4. Hashes Found....
 
-![[NTLMv2-Hashes.png]]
+![NTLMv2 hashes](Assets/NTLMv2-Hashes.png)
 
 Cracking The Captured Hashes:
 1. Put the hashes in the ntlmhash.txt (`EAlderson::ECORP:16771bf7....0000`)
@@ -77,7 +77,7 @@ Hands-on :
 	`\\atckr-ip`
 6. Check back Shell-2
 7. Hashes Found...
-![[impacket-ntlmrelayx-output.png]]
+![Impacket NTLM relay output](Assets/impacket-ntlmrelayx-output.png)
 
 > Tip 1:
 > `impacket-ntlmrelayx -tf targets.txt -smb2support -i`
